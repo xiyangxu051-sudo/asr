@@ -1,0 +1,16 @@
+# 用法（在 volc-doubao-asr-proxy/ 目录下）：
+#   docker compose up --build -d
+# 改了 config.yaml / server_pubkey.pem 不用重新 build（挂载进容器）；改了代码才 --build。
+services:
+  proxy:
+    build:
+      context: ..                              # demo/ 作为上下文（含 sauc_sdk_go + proxy）
+      dockerfile: volc-doubao-asr-proxy/Dockerfile
+    image: volc-doubao-asr-proxy:latest
+    container_name: volc-doubao-asr-proxy
+    ports:
+      - "18080:18080"
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro        # 配置（含 api_key/endpoint/kafka）
+      - ./server_pubkey.pem:/app/server_pubkey.pem:ro  # 服务端公钥
+    restart: unless-stopped

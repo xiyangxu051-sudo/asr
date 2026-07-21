@@ -1,0 +1,19 @@
+{
+  "ra_url": "https://sd77a0f4ummt3i4vnems0.apigateway-cn-beijing.volceapi.com/v1/security/token",
+  "ra_type": "tca",
+  "ra_service_name": "AICC.ConfidentialInference",
+  "ra_pods_info": "",
+  "ra_uid": "",
+  "ra_key_negotiation": true,
+  "ra_need_token": true,
+  "attest_must": false,
+  "ra_policy_id": "router_policy",
+  "bytedance_top_info": "",
+  "ra_attested_pods": [],
+  "ra_policy_ids": [],
+  "auth_token": "1f289444-cd5a-4dcc-bd0d-ea05b8d9e5cf",
+  "attest_interval": 3600,
+  "root_key_config": null,
+  "log_config": null,
+  "pub_key_path": null
+}

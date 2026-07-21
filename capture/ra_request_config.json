@@ -1,0 +1,8 @@
+{
+  "ra_url": "https://sd77a0f4ummt3i4vnems0.apigateway-cn-beijing.volceapi.com/v1/security/token",
+  "auth_token": "1f289444-cd5a-4dcc-bd0d-ea05b8d9e5cf",
+  "ra_service_name": "AICC.ConfidentialInference",
+  "ra_policy_id": "router_policy",
+  "ra_key_negotiation": true,
+  "bytedance_top_info": ""
+}

@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:/developSoftware/Python13/python.exe\" --version)",
+      "Bash(\"C:/developSoftware/Python13/python.exe\" -c \"import zipfile,glob; w=glob.glob\\('bytedance_volcengine_aicc_sdk-*.whl'\\)[0]; m=[l for l in zipfile.ZipFile\\(w\\).read\\('bytedance_volcengine_aicc_sdk-0.0.31.dist-info/METADATA'\\).decode\\(\\).splitlines\\(\\) if l.lower\\(\\).startswith\\('requires-dist'\\)]; [print\\(l\\) for l in m]\")",
+      "Bash(\"C:/developSoftware/Python13/python.exe\" -m pip install --only-binary=:all: \"msgpack\")",
+      "Bash(\"C:/developSoftware/Python13/python.exe\" -m pip install \"bytedance_volcengine_aicc_sdk-0.0.31-py3-none-any.whl\")",
+      "Bash(\"C:/developSoftware/Python13/python.exe\" -m pip install cryptography)",
+      "Bash(\"C:/developSoftware/Python13/python.exe\" -c \"from bytedance.volcengine_aicc_sdk.aicc_client import AICCClient; print\\('Import OK'\\)\")",
+      "Bash(\"C:/developSoftware/Python13/python.exe\" -m pip install \"jwcrypto~=1.5.6\" \"anthropic>=0.100.0,<=100\" \"huggingface_hub>=0.23,<1\" \"openai>=2.0.0,<=100\" \"tos~=2.8.1\" \"msgpack~=1.0.8\")",
+      "Bash(\"C:/developSoftware/Python13/python.exe\" -m pip install \"jwcrypto~=1.5.6\" \"anthropic>=0.100.0,<=100\" \"huggingface_hub>=0.23,<1\" \"openai>=2.0.0,<=100\" \"tos~=2.8.1\")",
+      "Bash(go version *)",
+      "Read(//c/Program Files/Go/bin/**)",
+      "Read(//c/Go/bin/**)",
+      "Read(//c/developSoftware/Go/bin/**)",
+      "Read(//c/Users/shaofeng.wu/go/bin/**)",
+      "Bash(cmd.exe //c \"where go\")",
+      "Bash(cmd.exe //c \"reg query \\\\\"HKLM\\\\\\\\SOFTWARE\\\\\\\\Go\\\\\\\\Go\\\\\" /v GOROOT\")",
+      "Bash(cmd.exe //c \"where ffmpeg\")",
+      "Bash(ls \"c:/developSoftware/Python13/Lib/site-packages/bytedance/jeddak_secure_channel/\" 2>&1)",
+      "Read(//c/developSoftware/Python13/Lib/site-packages/bytedance/jeddak_secure_channel/**)",
+      "WebSearch",
+      "Bash(curl -s --max-time 25 \"https://go.dev/dl/?mode=json\")",
+      "Bash(echo \"---EXIT $?---\")"
+    ]
+  }
+}

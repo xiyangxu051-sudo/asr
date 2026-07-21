@@ -1,0 +1,6 @@
+{
+  "nonce": "b64 len=16",
+  "mac": "b64 len=24",
+  "key": "b64 len=684",
+  "ciphertext": "b64 len=168"
+}

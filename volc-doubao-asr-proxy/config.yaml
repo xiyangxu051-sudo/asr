@@ -1,0 +1,27 @@
+# volc-doubao-asr-proxy 本地配置
+# api_key / endpoint 不在这里，由 SDK 经请求头 X-Api-Key / X-Api-Resource-Id 带入
+
+# proxy 监听地址（Higress / 客户端连这里）
+listen: ":18080"
+
+# 上游(火山) WebSocket base —— 只配到入口，路径（模型/模式，如 /sauc/bigmodel_async）
+# 由 SDK 请求的 path 决定，proxy 拼成完整目标 URL。
+#   直连火山：     wss://sd77a0f4ummt3i4vnems0.apigateway-cn-beijing.volceapi.com/api/v3
+#   Flow B 走网关：wss://app.cxmt.com/api/volc/aicc/doubao-asr-realtime/v1
+upstream_base: "wss://sd77a0f4ummt3i4vnems0.apigateway-cn-beijing.volceapi.com/api/v3"
+
+# 服务端 RSA 公钥 PEM（跳过 RA，本地加载）
+pubkey_path: "server_pubkey.pem"
+
+# 火山凭据（固定在 proxy，不下发给 SDK）
+api_key: "1f289444-cd5a-4dcc-bd0d-ea05b8d9e5cf"
+endpoint: "ep-20260605134154-mzz1m3s"
+
+# 用量上报 Kafka（集群，3 节点）。不配 brokers 则只打日志、不上报。
+kafka:
+  brokers:
+    - "ip1:13104"
+    - "ip2:13014"
+    - "ip3:13104"
+  topic: "asr-usage"
+

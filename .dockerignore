@@ -1,0 +1,13 @@
+# 构建 volc-doubao-asr-proxy 时排除无关内容（加速、缩上下文）
+**/.git
+**/.DS_Store
+**/*.exe
+**/bin/
+**/testdata/
+**/*_test.go
+__MACOSX/
+capture/
+sauc_python/
+sauc_websocket_reuse_python/
+sauc_websocket_reuse_python.zip
+volc-realtime-asr/

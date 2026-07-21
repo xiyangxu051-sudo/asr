@@ -1,0 +1,14 @@
+{
+  // Go 安装在非标准路径，显式指定，避免扩展找不到 go / gopls
+  "go.goroot": "C:\\Users\\shaofeng.wu\\go-sdk\\go",
+  "go.alternateTools": {
+    "go": "C:\\Users\\shaofeng.wu\\go-sdk\\go\\bin\\go.exe"
+  },
+  // 安装 gopls 等工具时走的代理（你网络访问不了 proxy.golang.org）
+  "go.toolsEnvVars": {
+    "GOPROXY": "https://goproxy.cn,direct",
+    "GOSUMDB": "off"
+  },
+  // 运行/构建时也带上代理
+  "go.toolsManagement.autoUpdate": false
+}
